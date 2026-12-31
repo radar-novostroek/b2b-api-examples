@@ -1,0 +1,7 @@
+.env
+.radar_sync_token
+*.csv
+changes_batch.json
+__pycache__/
+*.pyc
+.DS_Store
